@@ -39,7 +39,7 @@ void LineDisplay()
 void WriteText(const char* text_1, const char* text_2, const char* text_3, const char* text_4)
 {
   display.setTextColor(SSD1306_WHITE);
-  display.setTextSize(1);
+  display.setTextSize(2);
 
   const char* t1 = text_1 ? text_1 : "";
   const char* t2 = text_2 ? text_2 : "";

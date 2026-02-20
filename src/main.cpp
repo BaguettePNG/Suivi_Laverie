@@ -1,8 +1,7 @@
 #include <Arduino.h>
 
 #include "Display.h"
-
-
+#include "Web.h"
 
 void setup()
 {
@@ -13,6 +12,9 @@ void setup()
   /*
   initDisplay();
   */
+
+  // Web initialization
+  InitWeb();
 }
 
 void loop()
